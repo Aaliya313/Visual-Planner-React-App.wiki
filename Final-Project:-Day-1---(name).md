@@ -11,7 +11,7 @@
 4. Tina Georgescu
 
 ## Project description - what and why
-
+Organizing work into a planner so that it can provide a visual representation to monitor events and work in a more productive and organized way.
 
 
 ## Proposed API(s)
@@ -31,7 +31,7 @@
 10. Moment Timezone - A JavaScript library that provides comprehensive timezone support. This package can be used to convert times between different timezones and display them in your planner application.
 
 ## Rough breakdown of tasks
-
+Please see the projects tab in this repository or https://github.com/users/Aaliya313/projects/2
 
 ## Rudimentary/Preliminary mockup of project using ANY visualization tool (Figma, Balsamiq, Photoshop, MS Paint, Pencil and paper)
 
