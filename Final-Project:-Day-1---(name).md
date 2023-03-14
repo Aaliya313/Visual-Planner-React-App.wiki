@@ -15,6 +15,17 @@ Need to decide on a name
 ## Project description - what and why
 Organizing work into a planner so that it can provide a visual representation to monitor events and work in a more productive and organized way.
 
+### User Story
+As busy professional, I needs to keep track of my schedule and tasks.
+
+### Acceptance criteria
+I can add, edit, and delete tasks and events in the planner application.
+The planner application displays my schedule for the day, week, and month.
+I can set reminders and notifications for upcoming tasks and events.
+The planner application allows me to categorise tasks and events (e.g., work, personal, etc.).
+I can view her schedule in different formats (e.g., list, calendar, timeline).
+The planner application allows me to set recurring tasks and events.
+I can customise the appearance and layout of the planner application.
 
 ## Proposed API(s)
 1. Timezone API
