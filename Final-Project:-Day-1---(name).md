@@ -4,6 +4,8 @@
 2. DailyPlanner
 3. VisualPlanner
 
+Need to decide on a name
+
 ## Group Members
 1. Aaliya Ladha
 2. Raji Labana
