@@ -2,7 +2,7 @@
 ## Project names ideas :
 1. OrganizeMe
 2. DailyPlanner
-3. 
+3. VisualPlanner
 
 ## Group Members
 1. Aaliya Ladha
