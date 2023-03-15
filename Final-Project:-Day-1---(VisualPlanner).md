@@ -45,6 +45,8 @@ I can customise the appearance and layout of the planner application.
 Please see the projects tab in this repository or https://github.com/users/Aaliya313/projects/2
 
 ## Rudimentary/Preliminary mockup of project using ANY visualization tool (Figma, Balsamiq, Photoshop, MS Paint, Pencil and paper)
-https://www.figma.com/file/9qzp7ihsvKAyZnobrqW1bc/Untitled?node-id=0%3A1&t=ADefS1Ne55sBG5hx-1
+Overall plan: https://www.figma.com/file/9qzp7ihsvKAyZnobrqW1bc/Untitled?node-id=0%3A1&t=ADefS1Ne55sBG5hx-1
+
+Planner page: https://www.figma.com/file/HCL7B9okNwUMk0Zf9ZyFvZ/React-App%3A-Planner-page-design-layout?node-id=0%3A1&t=FBvRLjWfUVjG1MkI-1
 
 
